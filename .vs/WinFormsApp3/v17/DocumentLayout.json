@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\batak\\source\\repos\\WinFormsApp3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B10133A-A47E-4E06-9388-03855BCC3E30}|WinFormsApp3\\bootsShop.csproj|c:\\users\\batak\\source\\repos\\winformsapp3\\winformsapp3\\bootsshop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9B10133A-A47E-4E06-9388-03855BCC3E30}|WinFormsApp3\\bootsShop.csproj|solutionrelative:winformsapp3\\bootsshop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B10133A-A47E-4E06-9388-03855BCC3E30}|WinFormsApp3\\bootsShop.csproj|c:\\users\\batak\\source\\repos\\winformsapp3\\winformsapp3\\sqlwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B10133A-A47E-4E06-9388-03855BCC3E30}|WinFormsApp3\\bootsShop.csproj|solutionrelative:winformsapp3\\sqlwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B10133A-A47E-4E06-9388-03855BCC3E30}|WinFormsApp3\\bootsShop.csproj|c:\\users\\batak\\source\\repos\\winformsapp3\\winformsapp3\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B10133A-A47E-4E06-9388-03855BCC3E30}|WinFormsApp3\\bootsShop.csproj|solutionrelative:winformsapp3\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B10133A-A47E-4E06-9388-03855BCC3E30}|WinFormsApp3\\WinFormsApp3.csproj|c:\\users\\batak\\source\\repos\\winformsapp3\\winformsapp3\\data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B10133A-A47E-4E06-9388-03855BCC3E30}|WinFormsApp3\\WinFormsApp3.csproj|solutionrelative:winformsapp3\\data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B10133A-A47E-4E06-9388-03855BCC3E30}|WinFormsApp3\\WinFormsApp3.csproj|c:\\users\\batak\\source\\repos\\winformsapp3\\winformsapp3\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B10133A-A47E-4E06-9388-03855BCC3E30}|WinFormsApp3\\WinFormsApp3.csproj|solutionrelative:winformsapp3\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B10133A-A47E-4E06-9388-03855BCC3E30}|WinFormsApp3\\bootsShop.csproj|c:\\users\\batak\\source\\repos\\winformsapp3\\winformsapp3\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B10133A-A47E-4E06-9388-03855BCC3E30}|WinFormsApp3\\bootsShop.csproj|solutionrelative:winformsapp3\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B10133A-A47E-4E06-9388-03855BCC3E30}|WinFormsApp3\\bootsShop.csproj|c:\\users\\batak\\source\\repos\\winformsapp3\\winformsapp3\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9B10133A-A47E-4E06-9388-03855BCC3E30}|WinFormsApp3\\bootsShop.csproj|solutionrelative:winformsapp3\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B10133A-A47E-4E06-9388-03855BCC3E30}|WinFormsApp3\\bootsShop.csproj|c:\\users\\batak\\source\\repos\\winformsapp3\\winformsapp3\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B10133A-A47E-4E06-9388-03855BCC3E30}|WinFormsApp3\\bootsShop.csproj|solutionrelative:winformsapp3\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "sqlWork.cs",
+              "DocumentMoniker": "C:\\Users\\batak\\source\\repos\\WinFormsApp3\\WinFormsApp3\\sqlWork.cs",
+              "RelativeDocumentMoniker": "WinFormsApp3\\sqlWork.cs",
+              "ToolTip": "C:\\Users\\batak\\source\\repos\\WinFormsApp3\\WinFormsApp3\\sqlWork.cs",
+              "RelativeToolTip": "WinFormsApp3\\sqlWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T13:03:11.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\batak\\source\\repos\\WinFormsApp3\\WinFormsApp3\\models\\User.cs",
+              "RelativeDocumentMoniker": "WinFormsApp3\\models\\User.cs",
+              "ToolTip": "C:\\Users\\batak\\source\\repos\\WinFormsApp3\\WinFormsApp3\\models\\User.cs",
+              "RelativeToolTip": "WinFormsApp3\\models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T11:08:57.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "mainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\batak\\source\\repos\\WinFormsApp3\\WinFormsApp3\\mainForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp3\\mainForm.cs",
+              "ToolTip": "C:\\Users\\batak\\source\\repos\\WinFormsApp3\\WinFormsApp3\\mainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WinFormsApp3\\mainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T11:06:51.121Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "mainForm.cs",
+              "DocumentMoniker": "C:\\Users\\batak\\source\\repos\\WinFormsApp3\\WinFormsApp3\\mainForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp3\\mainForm.cs",
+              "ToolTip": "C:\\Users\\batak\\source\\repos\\WinFormsApp3\\WinFormsApp3\\mainForm.cs",
+              "RelativeToolTip": "WinFormsApp3\\mainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T11:06:21.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\batak\\source\\repos\\WinFormsApp3\\WinFormsApp3\\LoginForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp3\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\batak\\source\\repos\\WinFormsApp3\\WinFormsApp3\\LoginForm.cs",
+              "RelativeToolTip": "WinFormsApp3\\LoginForm.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T10:51:05.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Data.cs",
+              "DocumentMoniker": "C:\\Users\\batak\\source\\repos\\WinFormsApp3\\WinFormsApp3\\Data.cs",
+              "RelativeDocumentMoniker": "WinFormsApp3\\Data.cs",
+              "ToolTip": "C:\\Users\\batak\\source\\repos\\WinFormsApp3\\WinFormsApp3\\Data.cs",
+              "RelativeToolTip": "WinFormsApp3\\Data.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T08:07:10.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Service.cs",
+              "DocumentMoniker": "C:\\Users\\batak\\source\\repos\\WinFormsApp3\\WinFormsApp3\\Service.cs",
+              "RelativeDocumentMoniker": "WinFormsApp3\\Service.cs",
+              "ToolTip": "C:\\Users\\batak\\source\\repos\\WinFormsApp3\\WinFormsApp3\\Service.cs",
+              "RelativeToolTip": "WinFormsApp3\\Service.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T08:12:11.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "bootsShop.csproj",
+              "DocumentMoniker": "C:\\Users\\batak\\source\\repos\\WinFormsApp3\\WinFormsApp3\\bootsShop.csproj",
+              "RelativeDocumentMoniker": "WinFormsApp3\\bootsShop.csproj",
+              "ToolTip": "C:\\Users\\batak\\source\\repos\\WinFormsApp3\\WinFormsApp3\\bootsShop.csproj",
+              "RelativeToolTip": "WinFormsApp3\\bootsShop.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-08T08:06:57.406Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
